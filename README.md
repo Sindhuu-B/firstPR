@@ -11,7 +11,7 @@ Built for **Toggle Wars: The Flagsmith Experimentation Hackathon** (WeMakeDevs �
 | 🧪 **Experiment** | `onboarding_flow`: quiz first vs issue list first |
 | 📊 **Result** | Quiz **+29.2% lift** on `issue_opened` (24.6% → 31.8%), >99% chance to be best |
 
-![FirstPR issue feed](assets/app-feed.png)
+## FirstPR issue feed
 
 ---
 
